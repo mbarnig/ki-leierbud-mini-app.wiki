@@ -2,6 +2,9 @@ Pour compiler et exécuter l'application `ki-léierbud-mini-app` il faut procéd
 1. installer le code dans un dossier local `qubit-mini-app` (par git clone ou par téléchargement archive zip à partir de Github).
 2. ouvrir le terminal et passer dans le dossier `qubit-mini-app`.
 3. installer les modules Node avec la commande `npm install`.
+
+<img width="876" height="515" alt="npm-install-1" src="https://github.com/user-attachments/assets/681c8a7b-1b7f-493f-a88b-fa1167a85813" />
+
 4. vérifier que le dossier "node-modules" et le fichier "package-lock.json" ont été générés.
 5. (optionnel) : exécuter la commande `CONFIG_FILE=qubit-test.json npm run dev` et ouvrir le site web `http://localhost:3000`pour vérifier l'exécution correcte. Le terminal doit génerer les logs suivants :  
 
