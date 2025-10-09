@@ -9,7 +9,7 @@ Pour compiler et exécuter l'application `ki-léierbud-mini-app` il faut procéd
 
 7. vérifier que le dossier /out a été généré et inspecter son contenu. Il doit se présenter comme suit :   
 
-8. changer le nom du fichier /out en /qubit-test` et installer une copie du fichier dans la racine de l'ordinateur avec la commande `$ cp -r <source_directory> <destination_directory>`. Exemple sur mon MacBook :   
+8. changer le nom du fichier /out en /qubit-test et installer une copie du fichier dans la racine de l'ordinateur avec la commande `$ cp -r <source_directory> <destination_directory>`. Exemple sur mon MacBook :   
 ``` 
 cp -r Desktop/qubit-test/qubit-test qubit-test
 ``` 
