@@ -16,4 +16,4 @@ cp -r Desktop/qubit-test/qubit-test qubit-test
 
 9. démarrer un serveur local avec la commande `python3 -m http.server 3000`.
 
-10. ouvrir la page web correspondante dans un navigateur avce la commande `http://localhost:3000/qubit-test/en/12/`.
+10. ouvrir la page web correspondante dans un navigateur avec la commande `http://localhost:3000/qubit-test/en/12/`.
