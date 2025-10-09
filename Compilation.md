@@ -68,4 +68,28 @@ Serving HTTP on 0.0.0.0 port 3000 (http://0.0.0.0:3000/) ...
 127.0.0.1 - - [09/Oct/2025 19:19:16] code 404, message File not found
 127.0.0.1 - - [09/Oct/2025 19:19:16] "GET /qubit-test/de/471/assets/logo.svg HTTP/1.1" 404 -
 ``` 
+Je joins ci-après l'analyse des logs par ChatGPT-5 : 
+
+Ce que disent tes logs
+
+GET /_next/webpack-hmr → 404 normal
+
+C’est l’endpoint de hot reload (utilisé seulement en dev avec next dev).
+
+En build/export prod, il n’existe pas → 404 attendu. Rien à faire.
+
+GET /en/479/ → 404 car la page n’a pas été exportée
+
+Tu as des 200 sur /qubit-test/en/12/ et /qubit-test/de/73/, mais 404 sur /en/479/.
+
+Conclusion : out/qubit-test/en/479/index.html n’existe pas.
+
+➜ Solution : ajoute l’ID 479 dans getStaticPaths (ou génère toutes les routes nécessaires), rebuild + export.
+
+GET /favicon.ico → 404 chemin racine
+
+Le navigateur cherche à la racine du domaine (/favicon.ico).
+
+Si tu sers ton site sous /qubit-test/, place le fichier à /qubit-test/favicon.ico et référence-le avec un chemin absolu correct :
+
 
