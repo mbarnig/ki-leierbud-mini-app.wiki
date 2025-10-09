@@ -1,3 +1,0 @@
-Dans le chapitre d'introduction de l'histoire IA on peut ajouter les sous-chapitres suivants :  
-Les machines ...   
-* qui remplacent les recherches par des réponses  >>> nouvel 
