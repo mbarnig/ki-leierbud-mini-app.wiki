@@ -24,7 +24,48 @@ Pour compiler et exécuter l'application `ki-léierbud-mini-app` il faut procéd
 cp -r Desktop/qubit-test/qubit-test qubit-test (on iOS)
 cp -r NPM/WORKING/qubit-mini-app/qubit-test qubit-test (on Linux)
 ``` 
-
 9. démarrer un serveur local avec la commande `python3 -m http.server 3000`.
 
 10. ouvrir la page web correspondante dans un navigateur avec la commande `http://localhost:3000/qubit-test/en/12/`.
+
+<img width="1299" height="803" alt="python3-server" src="https://github.com/user-attachments/assets/c7934362-c2ce-4790-a7b5-938946e3a776" />
+
+```
+Serving HTTP on 0.0.0.0 port 3000 (http://0.0.0.0:3000/) ...
+127.0.0.1 - - [09/Oct/2025 19:18:23] code 404, message File not found
+127.0.0.1 - - [09/Oct/2025 19:18:23] "GET /_next/webpack-hmr HTTP/1.1" 404 -
+127.0.0.1 - - [09/Oct/2025 19:18:23] code 404, message File not found
+127.0.0.1 - - [09/Oct/2025 19:18:23] "GET /en/479/ HTTP/1.1" 404 -
+127.0.0.1 - - [09/Oct/2025 19:18:23] code 404, message File not found
+127.0.0.1 - - [09/Oct/2025 19:18:23] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/en/12/ HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/css/6a90bc65f5e25b7d.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/chunks/webpack-e69d45278720688c.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/chunks/framework-292291387d6b2e39.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/chunks/main-732cd9873be48451.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/chunks/pages/_app-83bffd16e2386ef9.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/chunks/pages/%5Blang%5D/%5Bslug%5D-37bdb02bf0c28ae7.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/u82ifZKC6M_QAwxtcn23Y/_buildManifest.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/u82ifZKC6M_QAwxtcn23Y/_ssgManifest.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/_next/static/chunks/187.bdb2fc996a7e610e.js HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] code 404, message File not found
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/en/12/assets/logo.svg HTTP/1.1" 404 -
+127.0.0.1 - - [09/Oct/2025 19:19:07] "GET /qubit-test/assets/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/de/73/ HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/chunks/webpack-e69d45278720688c.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/chunks/framework-292291387d6b2e39.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/chunks/main-732cd9873be48451.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/chunks/pages/_app-83bffd16e2386ef9.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/u82ifZKC6M_QAwxtcn23Y/_buildManifest.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/chunks/pages/%5Blang%5D/%5Bslug%5D-37bdb02bf0c28ae7.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/css/6a90bc65f5e25b7d.css HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/u82ifZKC6M_QAwxtcn23Y/_ssgManifest.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/_next/static/chunks/187.bdb2fc996a7e610e.js HTTP/1.1" 304 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] code 404, message File not found
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/de/73/assets/logo.svg HTTP/1.1" 404 -
+127.0.0.1 - - [09/Oct/2025 19:19:13] "GET /qubit-test/assets/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:16] "GET /qubit-test/de/471/ HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2025 19:19:16] code 404, message File not found
+127.0.0.1 - - [09/Oct/2025 19:19:16] "GET /qubit-test/de/471/assets/logo.svg HTTP/1.1" 404 -
+``` 
+
