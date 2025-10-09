@@ -5,15 +5,21 @@ Pour compiler et exécuter l'application `ki-léierbud-mini-app` il faut procéd
 
 <img width="876" height="515" alt="npm-install-1" src="https://github.com/user-attachments/assets/681c8a7b-1b7f-493f-a88b-fa1167a85813" />
 
+<img width="555" height="285" alt="npm-install-ios" src="https://github.com/user-attachments/assets/45c3ea94-b4f5-44bc-ac76-57b92cfee9c9" />
+
 4. vérifier que le dossier "node-modules" et le fichier "package-lock.json" ont été générés.
 
 5. (optionnel) : exécuter la commande `CONFIG_FILE=qubit-test.json npm run dev` et ouvrir le site web `http://localhost:3000`pour vérifier l'exécution correcte. Le terminal doit génerer les logs suivants :  
 
 <img width="903" height="335" alt="npm-run-dev-2" src="https://github.com/user-attachments/assets/f5a41d07-5ba8-4aa3-902d-963b820cacbe" />
 
+<img width="774" height="343" alt="npm-run-dev-ios" src="https://github.com/user-attachments/assets/15cb6afb-d802-418b-a5d9-d9049887ec1f" />
+
 6. exécuter la commande `BASE_PATH=/qubit-test NEXT_PUBLIC_BASE_PATH=/qubit-test CONFIG_FILE=qubit-test.json npm run build` pour compiler le code. Le terminal va générer les logs suivants :  
 
 <img width="849" height="929" alt="npm-run-build-1" src="https://github.com/user-attachments/assets/906779b3-c079-4f7c-b60b-342e4d2e82ea" />
+
+<img width="795" height="707" alt="npm-run-build-ios" src="https://github.com/user-attachments/assets/50c3cd43-c33c-4f19-a6bb-f6206b414877" />
 
 7. vérifier que le dossier /out a été généré et inspecter son contenu. Il doit se présenter comme suit :   
 
@@ -29,6 +35,9 @@ cp -r NPM/WORKING/qubit-mini-app/qubit-test qubit-test (on Linux)
 10. ouvrir la page web correspondante dans un navigateur avec la commande `http://localhost:3000/qubit-test/en/12/`.
 
 <img width="1299" height="803" alt="python3-server" src="https://github.com/user-attachments/assets/c7934362-c2ce-4790-a7b5-938946e3a776" />
+
+<img width="1061" height="833" alt="npm-python-server" src="https://github.com/user-attachments/assets/fe6cab38-53ff-4cf1-8c9d-147fa672bc12" />
+
 
 ```
 Serving HTTP on 0.0.0.0 port 3000 (http://0.0.0.0:3000/) ...
