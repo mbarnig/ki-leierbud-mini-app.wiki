@@ -10,6 +10,9 @@ rm -rf dist out && next build && mv out dist
 ```
 en 
 
-`rm -rf out && next build` .
+```
+rm -rf out && next build
+``` 
+
 
 
