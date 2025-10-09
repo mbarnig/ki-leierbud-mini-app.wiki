@@ -8,6 +8,8 @@ Les dossiers avec les ressources compilées sont appelés _out_ au départ, puis
 ```
 rm -rf dist out && next build && mv out dist
 ```
-en `rm -rf out && next build` .
+en 
+
+`rm -rf out && next build` .
 
 
