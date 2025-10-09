@@ -25,7 +25,7 @@ Pour compiler et exécuter l'application `ki-léierbud-mini-app` il faut procéd
 
 <img width="725" height="379" alt="folder-qubit-test" src="https://github.com/user-attachments/assets/6af0eb55-3a30-4620-89ec-cea8d76315c3" />
 
-8. changer le nom du fichier /out en /qubit-test et installer une copie du fichier dans la racine de l'ordinateur avec la commande `$ cp -r <source_directory> <destination_directory>`. Exemple sur mon MacBook :   
+8. changer le nom du fichier /out en /qubit-test et installer une copie du fichier dans la racine de l'ordinateur avec la commande `$ cp -r <source_directory> <destination_directory>`. Exemples sur mon MacBook et sur Ubuntu :   
 ``` 
 cp -r Desktop/qubit-mini-app/qubit-test qubit-test (on iOS)
 cp -r NPM/WORKING/qubit-mini-app/qubit-test qubit-test (on Linux)
