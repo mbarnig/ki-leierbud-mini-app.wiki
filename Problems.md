@@ -31,6 +31,30 @@ Le fichier vectoriel du logo se trouve dans le dossier /public/assets/. Le code 
           </a>
         </div>
 ```
+J'ai demandé à ChatGPT-5 si je peux supprimer le chargement dans le fichier [slug].js. Voici le résumé de la réponse :  
+Applique le patch : 
+```
+-  const logo = cfg.logo
+-    ? (cfg.logo.startsWith('/') ? withBase(cfg.logo) : cfg.logo)
+-    : withBase('/assets/logo.svg');
++  const toAbs = (p) => (p && !p.startsWith('/') ? `/${p}` : p);
++  const logo = withBase(cfg.logo ? toAbs(cfg.logo) : '/assets/logo.svg');
+
+ou
+
+const logo = withBase('/' + (cfg.logo ?? 'assets/logo.svg').replace(/^\/+/, ''));
+```
+La réponse à ma question pourquoi garder ce script dans [slug].js est la suivante : 
+
+Il faut le garder si ton site utilise un logo personnalisable par page (ou par langue) :  
+```
+ajoute une configuration (cfg.logo) qui change selon la page ou la langue ([lang], [slug]).
+Par exemple :
+/en/12/ → logo anglais
+/de/73/ → logo allemand
+/fr/45/ → logo français
+```
+J'ai donc modifié le code dans [slug].js.
 
 ### favicon.ico
 Le fichier favicon se trouve dans le dossier /public/assets/. Le code pour le charger est intégré dans deux fichiers distincts : 
