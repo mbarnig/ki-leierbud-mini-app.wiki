@@ -13,6 +13,32 @@ en
 ```
 rm -rf out && next build
 ``` 
+### logo.svg
+Le fichier vectoriel du logo se trouve dans le dossier /public/assets/. Le code pour le charger est intégré dans deux fichiers distincts :  
+##### /pages/[lang]/[slug].js 
+```js
+  const logo = cfg.logo
+    ? (cfg.logo.startsWith('/') ? withBase(cfg.logo) : cfg.logo)
+    : withBase('/assets/logo.svg');
+``` 
+##### /components/Layout.jsx
+```jsx
+<header className="site-header">
+        <div className="left">
+          {/* Logo cliquable */}
+          <a href={links?.about || '#'} onClick={onLogoClick} aria-label="About">
+            <img src={withBase('/assets/logo.svg')} alt="KI-Léierbud" className="logo" />
+          </a>
+        </div>
+```
 
+### favicon.ico
+Le fichier favicon se trouve dans le dossier /public/assets/. Le code pour le charger est intégré dans deux fichiers distincts : 
+##### /pages/[lang]/[slug].js 
+```js
+  const favicon = cfg.favicon
+    ? (cfg.favicon.startsWith('/') ? withBase(cfg.favicon) : cfg.favicon)
+    : withBase('/assets/favicon.ico');
+```
 
 
