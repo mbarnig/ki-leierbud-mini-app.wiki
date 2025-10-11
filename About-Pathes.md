@@ -12,3 +12,10 @@ Pour tester l'application en mode développement je passe dans ce dossier avec `
 Dans le dossier `qubit-mini-app` le dossier **/node-modules/** et le fichier **package-lock.json** ont été ajoutés.
 
 Au début il faut s'assurer qu'aucun fichier `package-lock.json` ou `package-lock.yaml` existe dans le dossier racine `Home`.
+
+Ensuite on peut compiler le code (build) avec la commande `npm run build` : 
+
+<img width="620" height="665" alt="npm-run-build" src="https://github.com/user-attachments/assets/b2b30a7f-07cc-44bf-9125-6ced0b2ec3dd" />
+
+
+
