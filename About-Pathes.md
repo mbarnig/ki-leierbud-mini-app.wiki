@@ -21,6 +21,7 @@ Un dossier **/out** est généré avec le contenu suivant :
 
 <img width="943" height="426" alt="dossier-out" src="https://github.com/user-attachments/assets/eb0d9b43-7e42-45e6-ac48-15bf8e0812d4" />
 
+Ensuite on peut lancer la commande `npm run start` qui démarre un serveur local avec `npx serve out` permettant d'ouvrir le site `http://localhost:3000/` dans un navigateur. Les logs suivants sont affichés : 
 
-
+<img width="893" height="931" alt="npm-run-start" src="https://github.com/user-attachments/assets/8790f6c7-fcac-4093-ae7b-d7353dd2afdd" />
 
