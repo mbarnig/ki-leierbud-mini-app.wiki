@@ -15,3 +15,4 @@ Dans le dossier `qubit-mini-app` les dossiers et fichiers suivants ont été ajo
 * /out/
 * package-lock.json
 
+Au début il faut s'assurer qu'aucun fichier `package-lock.json` ou `package-lock.yaml` existe dans le dossier racine `Home`.
