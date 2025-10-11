@@ -60,7 +60,7 @@ Un autre moyen de vérification constitue la console de développement du naviga
 
 En superposant les pages du contenu et de la console web `réseau` on peut suivre le chargement des différents fichiers entemps réel : 
 
-<img width="1349" height="912" alt="Capture d’écran 2025-10-10 à 11 37 15" src="https://github.com/user-attachments/assets/858ca325-0ac3-4136-b040-5fd190b61494" />
+<img width="1470" height="956" alt="inspector-web content-network" src="https://github.com/user-attachments/assets/211de408-d6c7-4c21-9d68-9d4fd6910ad3" />
 
 
 
