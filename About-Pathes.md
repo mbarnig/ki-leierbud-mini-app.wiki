@@ -29,3 +29,12 @@ J'ai demandé à ChatGPT-5 la signification des messages 304. Voici sa réponse 
 
 <img width="943" height="709" alt="reponse-chatgpt" src="https://github.com/user-attachments/assets/67701edc-0a9a-4d2d-93dd-b7a85279f1ce" />
 
+Pour exécuter mon application dans un serveur local Python j'exécute les commandes suivantes :
+```bash
+cd ~/NPM/qubit-mini-app/out
+python3 -m http.server 3000
+``` 
+Voici les logs : 
+
+<img width="984" height="693" alt="python-server" src="https://github.com/user-attachments/assets/21a67f99-3c73-46e5-ad11-100f320c548f" />
+
