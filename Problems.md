@@ -65,4 +65,6 @@ Le fichier favicon se trouve dans le dossier /public/assets/. Le code pour le ch
     : withBase('/assets/favicon.ico');
 ```
 
-
+### erreurs 404
+En analysant les logs signalés par le serveur local Python, j'ai identifié les erreurs 404 suivants : 
+* 
