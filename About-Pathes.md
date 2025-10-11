@@ -44,5 +44,12 @@ BASE_PATH=/qubit-test NEXT_PUBLIC_BASE_PATH=/qubit-test CONFIG_FILE=qubit-test.j
 ``` 
 <img width="1215" height="623" alt="npm-run-build-2" src="https://github.com/user-attachments/assets/b7f43e11-1d7f-4620-b8de-f1b9d7d364d0" />
 
-Ensuite le dossier `/out/` est renommé `/qubit-test/` et on l'istalle sur le serveur PLESK.
+Ensuite le dossier `/out/` est renommé `/qubit-test/` et on l'istalle sur le serveur PLESK : 
 
+<img width="1470" height="920" alt="httpdocs-plesk" src="https://github.com/user-attachments/assets/8f693193-9feb-48a4-bf93-e29168652940" />
+
+On peut accéder à cette mini-application avec l'URL `https://www.web3.lu/qubit-test/`. Il fonctionne comme prévue. Il reste à vérifier que dans les logs il n'y a pas d'erreurs. La figure qui suit montre la page avec les `dossiers logs` du serveur PLESK:
+
+<img width="1470" height="920" alt="file-manager-web3-lu" src="https://github.com/user-attachments/assets/f4cddc72-0dc3-4a01-a4c5-1159bd5f1250" />
+
+Un autre moyen de vérification constitue la console de développement du nagiateur : 
