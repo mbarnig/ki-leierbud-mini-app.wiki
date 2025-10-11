@@ -9,10 +9,6 @@ Pour tester l'application en mode développement je passe dans ce dossier avec `
 
 <img width="599" height="917" alt="npm-run-dev" src="https://github.com/user-attachments/assets/7cc4cb31-4f18-4eb9-827d-ed09ac86d59e" />
 
-Dans le dossier `qubit-mini-app` les dossiers et fichiers suivants ont été ajoutés : 
-
-* /node-modules/
-* /out/
-* package-lock.json
+Dans le dossier `qubit-mini-app` le dossier **/node-modules/** et le fichier **package-lock.json** ont été ajoutés.
 
 Au début il faut s'assurer qu'aucun fichier `package-lock.json` ou `package-lock.yaml` existe dans le dossier racine `Home`.
