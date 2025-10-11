@@ -23,5 +23,9 @@ Un dossier **/out** est généré avec le contenu suivant :
 
 Ensuite on peut lancer la commande `npm run start` qui démarre un serveur local avec `npx serve out` permettant d'ouvrir le site `http://localhost:3000/` dans un navigateur. Les logs suivants sont affichés : 
 
-<img width="893" height="931" alt="npm-run-start" src="https://github.com/user-attachments/assets/8790f6c7-fcac-4093-ae7b-d7353dd2afdd" />
+<img width="914" height="735" alt="npm-run-start" src="https://github.com/user-attachments/assets/79519da6-bd3c-407f-bd9f-5de734fedf3a" />
+
+J'ai demandé à ChatGPT-5 la signification des messages 304. Voici sa réponse : 
+
+<img width="943" height="709" alt="reponse-chatgpt" src="https://github.com/user-attachments/assets/67701edc-0a9a-4d2d-93dd-b7a85279f1ce" />
 
