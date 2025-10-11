@@ -52,4 +52,4 @@ On peut accéder à cette mini-application avec l'URL `https://www.web3.lu/qubit
 
 <img width="1470" height="920" alt="file-manager-web3-lu" src="https://github.com/user-attachments/assets/f4cddc72-0dc3-4a01-a4c5-1159bd5f1250" />
 
-Un autre moyen de vérification constitue la console de développement du nagiateur : 
+Un autre moyen de vérification constitue la console de développement du navigateur : 
