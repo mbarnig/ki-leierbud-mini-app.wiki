@@ -17,5 +17,10 @@ Ensuite on peut compiler le code (build) avec la commande `npm run build` :
 
 <img width="620" height="665" alt="npm-run-build" src="https://github.com/user-attachments/assets/b2b30a7f-07cc-44bf-9125-6ced0b2ec3dd" />
 
+Un dossier **/out** est généré avec le contenu suivant : 
+
+<img width="943" height="426" alt="dossier-out" src="https://github.com/user-attachments/assets/eb0d9b43-7e42-45e6-ac48-15bf8e0812d4" />
+
+
 
 
