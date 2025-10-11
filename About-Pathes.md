@@ -52,4 +52,19 @@ On peut accéder à cette mini-application avec l'URL `https://www.web3.lu/qubit
 
 <img width="1470" height="920" alt="file-manager-web3-lu" src="https://github.com/user-attachments/assets/f4cddc72-0dc3-4a01-a4c5-1159bd5f1250" />
 
-Un autre moyen de vérification constitue la console de développement du navigateur : 
+Un autre moyen de vérification constitue la console de développement du navigateur. Les tabs `réseau` et `source` sont les plus intéressants : 
+
+<img width="1522" height="468" alt="inspector-web-network" src="https://github.com/user-attachments/assets/5b5b4ac8-f94f-45a0-bbcb-ae753ac5fcb5" />
+
+<img width="1566" height="512" alt="inspector-web-source" src="https://github.com/user-attachments/assets/50a4a215-5ae8-4537-bbcf-afad25dd7d4b" />
+
+En superposant les pages du contenu et de la console web `réseau` on peut suivre le chargement des différents fichiers entemps réel : 
+
+<img width="1349" height="912" alt="Capture d’écran 2025-10-10 à 11 37 15" src="https://github.com/user-attachments/assets/858ca325-0ac3-4136-b040-5fd190b61494" />
+
+
+
+
+
+
+
