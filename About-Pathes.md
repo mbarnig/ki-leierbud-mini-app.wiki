@@ -38,3 +38,9 @@ Voici les logs :
 
 <img width="984" height="693" alt="python-server" src="https://github.com/user-attachments/assets/21a67f99-3c73-46e5-ad11-100f320c548f" />
 
+Pour générer un dossier (par exemple `qubit-test`) avec le code compilé à installer dans le dossier racine `httpdocs` d'un serveur PLESK, on utilise la commande build avec les préfixe du chemin (path) comme suit : 
+``` 
+BASE_PATH=/qubit-test NEXT_PUBLIC_BASE_PATH=/qubit-test CONFIG_FILE=qubit-test.json npm run build
+``` 
+
+
