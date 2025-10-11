@@ -42,5 +42,7 @@ Pour générer un dossier (par exemple `qubit-test`) avec le code compilé à in
 ``` 
 BASE_PATH=/qubit-test NEXT_PUBLIC_BASE_PATH=/qubit-test CONFIG_FILE=qubit-test.json npm run build
 ``` 
+<img width="1215" height="623" alt="npm-run-build-2" src="https://github.com/user-attachments/assets/b7f43e11-1d7f-4620-b8de-f1b9d7d364d0" />
 
+Ensuite le dossier `/out/` est renommé `/qubit-test/` et on l'istalle sur le serveur PLESK.
 
