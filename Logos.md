@@ -90,3 +90,44 @@ Dans ta page, ajoute du CSS global, puis utilise le lien d’image normal :
 Même si l’SVG est vectoriel (donc idéal), tu peux proposer des PNG pour compatibilité :
 * 512×93 px, 256×47 px, 128×23 px (ratio basé sur 660×120, ajuste si tu modifies).
 * En HTML/Markdown, c’est pareil, remplace juste la source :
+
+***
+
+Moi : J'ai joint le fichier globals.css. Prière de modifier le style du logo pour avoir la même hauteur dans le header que les boutons search etc et le même comportement lors de la réduction de la largeur de la fenêtre dans le navigateur.
+
+ChatGPT-5 : Super — j’ai adapté le style pour que le logo ait exactement la même hauteur que les contrôles du header (Search, Lang, flèches, etc.) et qu’il réagisse comme eux quand la fenêtre se rétrécit.
+Dans ta feuille globals.css, les contrôles utilisent --control-h pour la hauteur ; on va faire pareil pour le logo.
+
+### 🎯 Ce qu’on change
+* Le logo prend la hauteur var(--control-h) (la même que .btn, .lang, .nav, etc.). 
+* Le logo garde son ratio (width auto).
+* Comportement 100% responsive car --control-h dépend déjà de --header-h (donc des media queries existantes).
+
+### ✅ Patch CSS (remplacer le bloc .logo actuel)
+```css
+/* Logo aligné sur la hauteur des contrôles du header */
+.logo{
+  height: var(--control-h);     /* même hauteur que .btn / .lang / .nav */
+  width: auto;                  /* garder le ratio */
+  max-height: none;             /* inutile si height est fixée */
+  object-fit: contain;
+  display: block;
+}
+
+/* Si le logo est un <img> */
+.logo img{ height: var(--control-h); width: auto; display:block; }
+
+/* Si le logo est un SVG inline (<svg> dans le DOM) */
+.logo svg{ height: var(--control-h); width: auto; display:block; }
+```
+Remplace le blog existant : 
+```css
+.logo{
+  width: clamp(96px, 25vw, 240px);
+  height: auto;
+  max-height: calc(var(--header-h) - 12px);
+  object-fit: contain;
+  display: block;
+}
+``` 
+…par le nouveau bloc ci-dessus. (On n’utilise plus une largeur “clamp” mais une hauteur pilotée par --control-h.)
